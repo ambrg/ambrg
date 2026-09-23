@@ -4,8 +4,8 @@
 
 <img align="right" src="https://github-readme-stats.vercel.app/api?username=ambrg&count_private=true&show_icons=true&hide_title=true&hide=stars&theme=dark" />
 
-- :computer: .Net developer
-- :chart_with_upwards_trend: Data science enthusiast
+- :computer: AI-First
+- :chart_with_upwards_trend: Full stack, end-to-end, whatever you call
 - :book: Lifetime learner
 - 🤝 Always open for cooperation
 
