@@ -1,18 +1,18 @@
-<div align="center">
-   <h1>🎖 It's the <b>WILL</b>, not the skill. 🎖</h1>
-</div>
+AI engineer. Builds AI agents that do real work, and the tools and platforms around them.
 
-<img align="right" src="https://github-readme-stats.vercel.app/api?username=ambrg&count_private=true&show_icons=true&hide_title=true&hide=stars&theme=dark" />
+### Focus
 
-- :computer: AI-First
-- :chart_with_upwards_trend: Full stack, end-to-end, whatever you call
-- :book: Lifetime learner
-- 🤝 Always open for cooperation
+- **Agent architecture:** knowing when a task needs one fast agent and when it needs a team, and building systems where the agents make that call themselves.
+- **Safe agents:** letting them act on real systems without leaking credentials or making changes they shouldn't.
+- **Evaluation:** proving a new agent is as good as the old one before anyone relies on it.
+- **MCP and agent skills:** giving agents good tools, and making those tools easy to share.
 
-<br>
-<br>
-<br>
+### Stack
 
-<div align="center">
-   <img src="https://github-profile-trophy.vercel.app/?username=ambrg&theme=flat&no-frame=true&margin-w=30" />
-</div>
+Anything and everything. Whatever language, framework, model or cloud fits the problem.
+
+### Background
+
+Project manager before engineer, so the problem and the people who live with the result come first.
+
+Always open to working together: [LinkedIn](https://www.linkedin.com/in/ahmetbirgili)
